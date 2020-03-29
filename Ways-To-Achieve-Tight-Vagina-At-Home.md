@@ -11,9 +11,13 @@ A loose vagina is said to affect the quality of sex life. You may find it diffic
 A tight vagina makes a woman more confident and helps her enjoy a better sex life. Below listed are the key advantages of a tight vagina:
 
 •	More intense orgasms – A tight vagina offers more friction. During the intercourse, while a male thrust the vagina both the clitoris and labia move in the downward direction. This action stimulates the clitoris resulting in an orgasm.
+
 •	Men finds tight vagina more appealing – Men are naturally fascinated with women with bigger breasts and small tight vagina. They find women with loose vagina unattractive.
+
 •	Better sex life – A tight vagina enhances the sexual satisfaction of both the partners. While men enjoy the thrusting sensation women will love the feeling of tightness and more friction. Better sex life in turn helps to improve the relationship.
+
 •	Prevents urinary incontinence - Women with loose vagina are prone to suffer from urinary incontinence whereas a woman with tight vagina will rarely suffer from urinary incontinence.
+
 •	Increased self-confidence – A woman with tight vagina will have a better sex life and will feel more self-confident. This in turn, increases her sex appeal.
 
 **How can you tighten your vagina?**
@@ -21,7 +25,9 @@ A tight vagina makes a woman more confident and helps her enjoy a better sex lif
 Various methods have been devised that can help to tighten a loose vagina. You may choose following method depending on your convenience and budget:
 
 •	You may do Kegel exercises at your own at home. These exercises help to tighten the pelvic floor muscles 
+
 •	Another popular method of tightening a vagina is to use vaginal tightening gel, creams and sprays
+
 •	Women can also go for vaginoplasty. This method is expensive and not so convenient
 
 **More about Kegel exercisers and vaginal tightening gels**
