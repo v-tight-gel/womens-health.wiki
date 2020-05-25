@@ -2,7 +2,7 @@ Kegels apparently is not for everyone. Instead, women should be doing squats and
 
 The pelvic health physiotherapist has agreed to answer some questions that are all related to how pelvic floor health can lower the pain and enhance love life: 
 
-**What is A Pelvic Floor Therapist? **
+**What is A Pelvic Floor Therapist?**
 
 A pelvic floor therapist assesses and is known for treating the whole body. An assessment includes a comprehensive external orthopedic exam and some internal vaginal or rectal exam for assessing the musculature, connective tissues and some neural mobility within the pelvis area. 
 
@@ -15,7 +15,7 @@ Kegels are seen improving sex life, but some new research suggests that such adv
 Providing some sexual awareness and function is one of five functions of the pelvic floor. The pelvic floor muscles are known for supporting the tone in the vaginal and rectal canals and they might assist in blood flow for achieving orgasm. 
 In order for all five functions to work optimally, pelvic floor muscles should have healthy tone. Kegels is known for improving the strength and function of the pelvic floor, but also remember not everyone should be doing Kegels, especially if their muscles are known to be too tight or stiff. 
 
-**Some More Thoughts on Kegels **
+**Some More Thoughts on Kegels**
 
 Both men and women can experience painful intercourse, but they do not have to live with it. Pain is known for representing an issue that can be addressed by looking carefully at the tissues of the pelvic floor, vulva, perineum, and also hips. Other gynecological factors may need to be considered as well, which include vaginal dryness and hormonal problems. Do not be afraid of getting it up with your healthcare provider. Pain is actually not normal. 
 
